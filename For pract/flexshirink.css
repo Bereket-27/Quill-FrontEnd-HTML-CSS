@@ -1,0 +1,38 @@
+body{
+    color: white;
+    font-size: 3rem;
+
+}
+.flex-container{
+    background-color: lightgray;
+    height: 50rem;
+    width: 100rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+}
+
+.flex-item-1{
+    width: 30rem;
+    height: 10rem;
+    background-color: blue;
+
+}
+
+.flex-item-2{
+    width: 30rem;
+    height: 10rem;
+    background-color: purple;
+
+}
+.flex-item-3{
+    width: 30rem;
+    height: 10rem;
+    background-color: red;
+    
+}
+.flex-item-4{
+    width: 30rem;
+    height: 10rem;
+    background-color: green;
+}
